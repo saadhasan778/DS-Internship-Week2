@@ -1,0 +1,18 @@
+# Jupyter Notebook checkpoints (auto-generated, not needed in version control)
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+.venv/
+venv/
+env/
+
+# OS-specific junk files
+.DS_Store
+Thumbs.db
+
+# Environment variable files (in case secrets/config are added later)
+.env
