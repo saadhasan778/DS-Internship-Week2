@@ -4,7 +4,7 @@ cleaning_pipeline.py
 Reusable data cleaning pipeline for the Kaggle Titanic dataset.
 
 This module contains the same cleaning logic developed and explained
-step-by-step in notebooks/01_data_cleaning.ipynb. Extracting it into a
+step-by-step in 01_data_cleaning.ipynb. Extracting it into a
 standalone .py file allows it to be imported and reused in other scripts
 or notebooks (e.g. to clean test.csv using the exact same logic).
 
@@ -12,7 +12,7 @@ Usage:
     from cleaning_pipeline import clean_titanic_data
     import pandas as pd
 
-    raw_df = pd.read_csv("data/raw/train.csv")
+    raw_df = pd.read_csv("train.csv")
     cleaned_df = clean_titanic_data(raw_df)
 """
 
@@ -71,8 +71,8 @@ def clean_titanic_data(raw_dataframe: pd.DataFrame) -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    # Allows running this file directly: python src/cleaning_pipeline.py
-    raw_df = pd.read_csv("data/raw/train.csv")
+    # Allows running this file directly: python cleaning_pipeline.py
+    raw_df = pd.read_csv("train.csv")
     cleaned_df = clean_titanic_data(raw_df)
-    cleaned_df.to_csv("data/processed/cleaned_titanic_data.csv", index=False)
+    cleaned_df.to_csv("cleaned_titanic_data.csv", index=False)
     print(f"Cleaned data saved. Shape: {cleaned_df.shape}")
